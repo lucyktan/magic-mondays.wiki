@@ -6,3 +6,4 @@
 3. `git clone https://github.com/lucyktan/magic-mondays.git`
 4. `cd magic-mondays`
 5. `npm start`
+6. Download Expo on desktop and on your phone: https://docs.expo.io/versions/latest/introduction/installation.html 
