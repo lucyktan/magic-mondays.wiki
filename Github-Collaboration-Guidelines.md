@@ -7,7 +7,8 @@
 * `git branch sam-submitbutton-3`
 4. Switch to your branch: `git checkout sam-submitbutton-3`
 5. Develop the feature.
-6. **Write tests for the feature**. Ensure they are passing, and ideally close to 100% coverage on your branch.
+6. **Write tests for the feature**. Ensure they are passing, and ideally close to 100% coverage of the files you modified.
+* `jest --coverage`
 7. Ensure all files are staged: `git add . `
 8. Push your changes: `git push origin sam-submitbutton-3`
 9. Open a pull request for your branch. Make sure to reference the issue number(s) in the comments of the pull request, like this: `issue #3`.
