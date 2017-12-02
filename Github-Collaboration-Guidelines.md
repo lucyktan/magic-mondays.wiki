@@ -15,5 +15,5 @@
 11. Address the requested changes by fixing them on your branch, and committing and pushing the changes to your branch. Please do not merge or close the pull request at this point, as your reviewer may still request further changes if your code is not fixed yet. 
 12. Wait for your reviewer to approve your changes and the pull request.
 13. Once the pull request is approved, you may merge your branch into master by clicking on "Merge" or "Squash and Merge" at the bottom of the pull request page.
-14. Close the issue and move it to the Merged/Done column.
+14. Close the issue and move it to the Merged/Done column on the Tech project board..
 
