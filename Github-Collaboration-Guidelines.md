@@ -2,7 +2,7 @@
 2. Visit the Projects tab, specifically the [Tech board](https://github.com/lucyktan/magic-mondays/projects/1).
 * Create card.
 * Convert card to issue.
-* Assign the card to yourself or another team member.
+* Assign the issue to yourself or another team member.
 3. Create a branch, ideally in this format: `<your name>-<feature>-<issue number>`, like this: 
 * `git branch sam-submitbutton-3`
 4. Switch to your branch: `git checkout sam-submitbutton-3`
